@@ -3,7 +3,7 @@
 A modern, responsive landing page for a plant shop and gardening service brand.  
 Built with **HTML5** and **CSS3** (no frameworks) – clean, green, and lively.
 
-<img width="1899" height="1092" alt="image" src="https://github.com/user-attachments/assets/7b601c28-853f-4cb6-a531-2814b1177a03" />
+<img width="1887" height="868" alt="image" src="https://github.com/user-attachments/assets/a4755d1e-5d56-4cd4-bdcb-8a8520f39635" />
 <img width="1854" height="809" alt="image" src="https://github.com/user-attachments/assets/4c5ca6dd-f4b6-49e0-ab42-b41eb9816f02" />
 <img width="1889" height="992" alt="image" src="https://github.com/user-attachments/assets/49039339-b799-4637-a76f-6f50555ebe75" />
 <img width="1866" height="730" alt="image" src="https://github.com/user-attachments/assets/b270a02a-67fa-4a0c-846f-834445329f2f" />
