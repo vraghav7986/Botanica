@@ -1,0 +1,401 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.homeback {
+  background-image: url("Leaves\ Texture\ Deep\ Green\ Natural\ A\ Captivating\ Background\ Backgrounds\ _\ JPG\ Free\ Download\ -\ Pikbest.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  min-height: 700px;
+  width: 100%;
+}
+.nav {
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: transparent;
+  width: 100%;
+}
+.ok {
+  color: white;
+  font-size: 30px;
+}
+.centre {
+  background: rgba(240, 236, 236, 0.2);
+  border-radius: 50px;
+  height: 40px;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+}
+.centre a {
+  color: white;
+  text-decoration: none;
+  padding: 20px;
+}
+.Sign {
+  border-radius: 50px;
+  border: none;
+  background-color: yellow;
+  color: black;
+  width: 120px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: 0.5s;
+  cursor: pointer;
+}
+.Sign:hover {
+  /* background-color: #ffcc33;
+  box-shadow: 10px 10px whitesmoke; */
+  background: rgba(240, 236, 236, 0.2);
+  border-radius: 50px;
+  height: 40px;
+  color: white;
+}
+.infohome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  margin-top: 150px;
+  color: whitesmoke;
+  font-size: 30px;
+  text-align: center;
+}
+.description {
+  margin-top: 45px;
+  color: whitesmoke;
+  font-size: 15px;
+  text-align: center;
+}
+.watch {
+  border-radius: 50px;
+  width: 100px;
+  height: 30px;
+  background: rgba(236, 230, 230, 0.204);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  text-decoration: none;
+  color: whitesmoke;
+}
+.homelast {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* .watch{
+    background: transparent;
+    font-size: 20px;
+    border-radius: 50px;
+    border-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    text-decoration: none;
+    width: 120px;
+  height: 30px;
+  color: black; */
+/* border-radius: 50px;
+  border: none;
+  background-color: transparent;
+  color: black;
+  width: 120px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: 0.5s;
+  cursor: pointer; */
+/* } */
+.Call {
+  font-size: 20px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  color: whitesmoke;
+}
+.secnd {
+ background: #071f16;
+  display: flex;
+  flex-direction: row;
+  min-height: 700px;
+  width: 100%;
+}
+.secimg {
+  background-image: url("The\ abandoned\ greenhouse\ ___\,\ Alexandre\ Martin.jpg");
+  width: 600px;
+  height: 400px;
+  margin-top: 100px;
+  margin-left: 120px;
+  border-radius: 50px;
+  border: 2px solid black;
+  align-items: center;
+  justify-content: center;
+}
+.wrrs {
+  font-size: 20px;
+  color: white;
+  max-width: 600px;
+  height: 500px;
+  font-weight: normal;
+  margin-left: 50px;
+  flex: 1.2;
+  min-width: 280px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  font-family: "Inter", sans-serif;
+  margin-top: 150px;
+}
+.learn {
+  border-radius: 50px;
+  border: none;
+  background-color: yellow;
+  color: black;
+  width: 120px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: 0.5s;
+  cursor: pointer;
+  margin-top: 20px;
+}
+/* @media (max-width: 800px) {
+  .secnd {
+    flex-direction: column;
+    text-align: center;
+  }
+  .learn {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .secimg {
+    margin-left: auto;
+    margin-right: auto;
+  }
+} */
+/* .three{
+  background-color: rgb(15, 36, 15);
+  width: 100%;
+  height: 100%;
+ } */
+.three {
+  background-color: rgb(15, 36, 15);
+  min-height: 500px;
+  width: 100%;
+ 
+  
+  text-align: center;
+}
+.tpp{
+  font-size: 30px;
+   color: whitesmoke;
+}
+.pp{
+  color: whitesmoke;
+}
+/* SECTION */
+.three {
+  background: #071f16;
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+}
+
+.three h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.three p {
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+/* CONTAINER */
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  width: 280px;
+  height: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  transition: 0.3s;
+}
+
+/* IMAGES (rename files simple) */
+.card:nth-child(1) {
+  background-image: url("New\ Upcycle\ Ideas\ 719\ -\ Funky\ Junk\ Interiors.jpg");
+}
+.card:nth-child(2) {
+  background-image: url("14\ Best\ Front\ Door\ Planter\ Combos\ That\ Look\ Good\ Year-Round\ –\ Octopus\ Doors\ &\ Skirting.jpg");
+}
+.card:nth-child(3) {
+  background-image: url("Unlock\ the\ Secret\ to\ Stunning\ Flower\ Pots\ with\ This\ Simple\ Formula!.jpg");
+}
+
+/* HOVER (same for all) */
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* RATING */
+.rating {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: white;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* PLUS BUTTON */
+.plus {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: white;
+  color: black;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TEXT OVERLAY */
+.card-content {
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.2),
+    transparent
+  );
+}
+
+/* TEXT */
+.card h2 {
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .card-container {
+    flex-direction: column;
+  }
+}
+/* SECTION */
+.services {
+  background: #071f16;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.services h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.services p {
+  color: #ccc;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+/* CONTAINER */
+.service-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.service-card {
+  background: linear-gradient(145deg, #0c2b1f, #0a241a);
+  width: 250px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  transition: 0.3s;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* ICON */
+.service-card i {
+  font-size: 40px;
+  color: #c9ff6a;
+  margin-bottom: 20px;
+}
+
+/* TITLE */
+.service-card h3 {
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.service-card p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* LINK */
+.service-card span {
+  font-size: 14px;
+  color: #c9ff6a;
+  font-weight: bold;
+}
+
+/* HOVER EFFECT */
+.service-card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(145deg, #145c3a, #0f3d2a);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .service-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
