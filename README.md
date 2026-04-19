@@ -65,4 +65,4 @@ For commercial use, please replace all placeholder images with licensed or origi
 ## 👩‍🌾 Credits
 
 - Font Awesome – icons
-- Design & code – [Raghav Verma]
+- Design & code – Raghav Verma
